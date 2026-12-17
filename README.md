@@ -6,12 +6,18 @@
 
 ---
 
-## Download APK
+## APK Output & Installation
 
-- **GitHub Releases (latest prebuilt APK):**  
-  `https://github.com/NURJAKS/sentra-ai-mobile/releases/latest/download/sentra-ai-v1.1.0.apk`
-- **Local Gradle build output path:**  
+- **Built Release APK path (after `./gradlew assembleRelease`):**  
   `mobile-android/app/build/outputs/apk/release/app-release.apk`
+- **Install onto a connected Android device via ADB:**
+  ```bash
+  adb install -r mobile-android/app/build/outputs/apk/release/app-release.apk
+  ```
+- **Publish a GitHub Release APK (optional):**
+  ```bash
+  gh release create v1.1.0 mobile-android/app/build/outputs/apk/release/app-release.apk#sentra-ai-v1.1.0.apk
+  ```
 
 ---
 
