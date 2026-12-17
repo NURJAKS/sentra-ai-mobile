@@ -6,17 +6,15 @@
 
 ---
 
-## APK Output & Installation
+## Direct APK Download & Installation
 
+- **Direct HTTPS download (latest verified v1.1.0 release APK):**  
+  https://globalguard.92.5.154.45.sslip.io/download/sentra-ai.apk
 - **Built Release APK path (after `./gradlew assembleRelease`):**  
   `mobile-android/app/build/outputs/apk/release/app-release.apk`
 - **Install onto a connected Android device via ADB:**
   ```bash
   adb install -r mobile-android/app/build/outputs/apk/release/app-release.apk
-  ```
-- **Publish a GitHub Release APK (optional):**
-  ```bash
-  gh release create v1.1.0 mobile-android/app/build/outputs/apk/release/app-release.apk#sentra-ai-v1.1.0.apk
   ```
 
 ---
