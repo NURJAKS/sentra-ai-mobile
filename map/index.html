@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Sentra AI — Қауіпті учаскелер картасы (Қызылорда)</title>
+  <link rel="stylesheet" href="./leaflet.css" />
+  <script src="./leaflet.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; width: 100%; background: #060B18; color: #F8FAFC; font-family: 'Inter', -apple-system, sans-serif; overflow: hidden; }
+    #map { width: 100%; height: 100%; background: #060B18; }
+    .filter-bar {
+      position: fixed; top: 10px; left: 10px; right: 10px; z-index: 1000;
+      display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+    .filter-bar::-webkit-scrollbar { display: none; }
+    .pill {
+      flex-shrink: 0;
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(148,163,184,0.28);
+      background: rgba(11,19,36,0.92);
+      color: #CBD5E1;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+    }
+    .pill.active { background: #38BDF8; color: #04101C; border-color: #38BDF8; }
+    .dot-ind { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+    .dot-red { background: #EF4444; }
+    .dot-amber { background: #F59E0B; }
+    .dot-purple { background: #A855F7; }
+    .leaflet-popup-content-wrapper { background: #0F1A31; color: #F8FAFC; border: 1px solid rgba(56,189,248,0.35); border-radius: 12px; }
+    .leaflet-popup-tip { background: #0F1A31; }
+    .pop-title { font-weight: 800; font-size: 13.5px; margin-bottom: 4px; }
+    .pop-addr { font-size: 11.5px; color: #38BDF8; margin-bottom: 6px; }
+    .pop-desc { font-size: 12px; color: #CBD5E1; line-height: 1.45; margin-bottom: 8px; }
+    .pop-btn {
+      background: #1E2E4A; color: #38BDF8; border: 1px solid rgba(56,189,248,0.45);
+      border-radius: 8px; padding: 5px 10px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="filter-bar">
+    <button class="pill active" data-cat="all">Барлығы (<span id="c-all">0</span>)</button>
+    <button class="pill" data-cat="street_danger"><span class="dot-ind dot-red"></span>Қауіпті учаске (<span id="c-street">0</span>)</button>
+    <button class="pill" data-cat="qr_fraud"><span class="dot-ind dot-amber"></span>QR / Фишинг (<span id="c-qr">0</span>)</button>
+    <button class="pill" data-cat="phone_scam"><span class="dot-ind dot-purple"></span>Телефон алаяқтығы (<span id="c-phone">0</span>)</button>
+  </div>
+  <div id="map"></div>
+
+  <script>
+    const _apiOverride = new URLSearchParams(window.location.search).get('api');
+    const API = _apiOverride
+      ? _apiOverride.replace(/\/$/, '')
+      : (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.hostname === '10.0.2.2'
+          ? window.location.origin
+          : 'https://api.globalguard.92.5.154.45.sslip.io');
+    const map = L.map('map', { zoomControl: false }).setView([44.844, 65.492], 13);
+    L.control.zoom({ position: 'bottomright' }).addTo(map);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; OpenStreetMap | Sentra AI'
+    }).addTo(map);
+
+    const layerGroup = L.layerGroup().addTo(map);
+    let currentCat = 'all';
+
+    const CAT_STYLE = {
+      street_danger: { color: '#EF4444', label: 'Қауіпті учаске' },
+      qr_fraud: { color: '#F59E0B', label: 'QR / Фишинг ошағы' },
+      phone_scam: { color: '#A855F7', label: 'Телефон алаяқтығы' }
+    };
+
+    function esc(s) {
+      return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+
+    window.confirmHazard = async function(id) {
+      try {
+        await fetch(`${API}/v1/map/hazards/${id}/confirm`, { method: 'POST' });
+        loadHazards();
+      } catch {}
+    };
+
+    async function loadHazards() {
+      try {
+        const q = currentCat === 'all' ? '' : `?category=${encodeURIComponent(currentCat)}`;
+        const data = await fetch(`${API}/v1/map/hazards${q}`).then(r => r.json());
+        document.getElementById('c-all').textContent = data.total ?? 0;
+        document.getElementById('c-street').textContent = data.counts?.street_danger ?? 0;
+        document.getElementById('c-qr').textContent = data.counts?.qr_fraud ?? 0;
+        document.getElementById('c-phone').textContent = data.counts?.phone_scam ?? 0;
+
+        layerGroup.clearLayers();
+        const boundsPts = [];
+        (data.items || []).forEach(it => {
+          const st = CAT_STYLE[it.category] || CAT_STYLE.street_danger;
+          boundsPts.push([it.lat, it.lng]);
+          L.circle([it.lat, it.lng], {
+            color: st.color,
+            fillColor: st.color,
+            fillOpacity: 0.28,
+            weight: 2,
+            radius: it.radius_m || 260
+          }).addTo(layerGroup);
+
+          const m = L.circleMarker([it.lat, it.lng], {
+            radius: 9,
+            color: '#060B18',
+            weight: 2.5,
+            fillColor: st.color,
+            fillOpacity: 1
+          }).addTo(layerGroup);
+
+          m.bindPopup(`
+            <div style="min-width:210px;">
+              <div style="font-size:10.5px; font-weight:800; color:${st.color}; text-transform:uppercase; margin-bottom:3px;">${esc(st.label)} • ${it.reports_count} шағым</div>
+              <div class="pop-title">${esc(it.title)}</div>
+              <div class="pop-addr">${esc(it.address || it.city)}</div>
+              <div class="pop-desc">${esc(it.description)}</div>
+              <button class="pop-btn" onclick="confirmHazard(${it.id})">Растау (+1)</button>
+            </div>
+          `);
+        });
+        if (boundsPts.length && !window.__didFitBounds) {
+          window.__didFitBounds = true;
+          map.invalidateSize();
+          map.fitBounds(boundsPts, { padding: [26, 26], maxZoom: 14 });
+        }
+      } catch (e) {
+        console.error(e);
+      }
+    }
+
+    document.querySelectorAll('.pill').forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentCat = btn.dataset.cat;
+        loadHazards();
+      };
+    });
+
+    loadHazards();
+    setInterval(loadHazards, 15000);
+  </script>
+</body>
+</html>

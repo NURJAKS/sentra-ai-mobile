@@ -1,0 +1,48 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: sentra-mobile-backend
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    environment:
+      - DATABASE_URL=sqlite:///./database/phishguard.db
+      - BASE_URL=${BASE_URL:-http://localhost:8000}
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY:-}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-2.5-flash}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY:-}
+      - SECRET_KEY=${SECRET_KEY:-sentra-mobile-dev-secret-change-me}
+      - AUTH_REQUIRED=${AUTH_REQUIRED:-false}
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN:-}
+      - TELEGRAM_CHAT_ID=${TELEGRAM_CHAT_ID:-}
+      - PHISHGUARD_AI_LANG=${PHISHGUARD_AI_LANG:-ru}
+    volumes:
+      - ./backend/database:/app/database
+      - ./backend/uploads:/app/uploads
+      - ./backend/rules.json:/app/rules.json
+      - ./backend/official_sources.json:/app/official_sources.json
+      - ./backend/auto_scan_config.json:/app/auto_scan_config.json
+      - ./map:/app/map:ro
+    restart: unless-stopped
+
+  tg-bot:
+    build:
+      context: ./backend
+    container_name: sentra-mobile-tg-bot
+    profiles:
+      - bot
+    depends_on:
+      - backend
+    environment:
+      - DATABASE_URL=sqlite:///./database/phishguard.db
+      - BASE_URL=${BASE_URL:-http://backend:8000}
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY:-}
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN:-}
+      - TELEGRAM_CHAT_ID=${TELEGRAM_CHAT_ID:-}
+    command: ["python", "telegram_bot.py"]
+    volumes:
+      - ./backend/database:/app/database
+      - ./backend/rules.json:/app/rules.json
+      - ./backend/official_sources.json:/app/official_sources.json
+    restart: unless-stopped

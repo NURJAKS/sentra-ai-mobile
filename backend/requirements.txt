@@ -1,0 +1,39 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+sqlalchemy==2.0.23
+pydantic==2.5.0
+python-multipart==0.0.6
+python-dateutil==2.8.2
+requests==2.31.0
+python-dotenv==1.2.2
+beautifulsoup4==4.12.3
+google-genai==0.2.2
+PyPDF2==3.0.1
+python-docx==1.1.0
+mammoth==1.6.0
+openpyxl==3.1.2
+xlrd==2.0.1
+openai>=1.10.0
+
+# Document Authenticity Check (anti-fraud, not antivirus)
+pillow==10.4.0
+olefile==0.47
+signxml==3.2.2
+
+# Database and Cache
+redis==5.0.1
+psycopg2-binary==2.9.9
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Telegram Interactive Bot Worker
+aiogram==3.15.0
+qrcode==8.0
+
+# Local Neural Scam Classifier (wiiqliw/saq-scam-xlmr INT8 ONNX)
+onnxruntime>=1.18.0
+tokenizers>=0.19.0
+numpy>=1.26.0
+
+
+

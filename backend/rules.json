@@ -1,0 +1,819 @@
+{
+  "blacklist_domains": [
+    "009casino.co",
+    "100jilicasinoph.com",
+    "100jiligcashcasino.com",
+    "18pkcasino.com",
+    "1xcasino-55751.pro",
+    "22twogcashcasino.com",
+    "24casino-ie.org",
+    "3jlslot.vip",
+    "3volk-ae.win",
+    "4jokerscasino.com",
+    "55bmwcasinoph.com",
+    "55jlcasinoph.com",
+    "57vgcashcasino.com",
+    "588jlgcashcasino.com",
+    "62jlgcashcasino.com",
+    "666casino.fun",
+    "678slots31.com",
+    "69casino.vip",
+    "6norm-xe.win",
+    "74spinto218.casino",
+    "770-casinos.org",
+    "777betcasino.site",
+    "777betonlinecasinologin.com",
+    "777casinoapk.net",
+    "777casinoappapk.net",
+    "777casinobd.com",
+    "777casinocolombia.com",
+    "777slots.bond",
+    "77superslotsuskes.com",
+    "789betcasino.app",
+    "789luckslots.com",
+    "78slotsgo.net",
+    "7ballcasino.app",
+    "7bitcasino-wins.com",
+    "7cslotcasino.net",
+    "7k1219.casino",
+    "7k4222.casino",
+    "7k834u.casino",
+    "7khmgu.casino",
+    "7slots.today",
+    "866jlcasinoph.com",
+    "866jlgcashcasino.com",
+    "8728slotsb.com",
+    "8768slots.org",
+    "888bcasinogame.com",
+    "888casino3.com",
+    "888slot77.top",
+    "88ecasino.com",
+    "8k8casino.app",
+    "96phcasinoph.com",
+    "9777casino.org",
+    "999casinopuzzle.com",
+    "999slots-m.com",
+    "999slots.games",
+    "999slots.xyz",
+    "9bet.ru.com",
+    "9betcasino.vip",
+    "9slotgame.bio",
+    "aaajiligcashcasino.com",
+    "abcslot88.xyz",
+    "abuking-casino.net",
+    "active-elslotss.xyz",
+    "adacasino.org",
+    "admiralcasino1.xyz",
+    "arcasinobuenosaires.com",
+    "arkadacasino231.com",
+    "auf08062.casino",
+    "az-betandreas-slot.com",
+    "bajicasino6.com",
+    "bankffin-kz.netlify.app",
+    "beepbeep-casino.click",
+    "bestcryptocasinou0026onlinesp.lol",
+    "bestinarizona.casino",
+    "bestonlinecasinos24.com",
+    "casinorutoponlinetop11.xn--80afwrr.xn--p1ai",
+    "e.kizdar-tokalki.net",
+    "egov-kz-payout.vercel.app",
+    "faro-casino311.com",
+    "fenix-casino137.com",
+    "gamacasino160.com",
+    "giris.milanobeta.com",
+    "halyk-bank.netlify.app",
+    "halykbank-kz.netlify.app",
+    "hozsekrety.ru",
+    "ir1s-58la.com",
+    "kaspi-bonus-payout-2026.vercel.app",
+    "kz-photo-view.xyz",
+    "olimpcasinokzzz.com",
+    "phishguard.92.5.154.45.sslip.io",
+    "play.fin66.cc",
+    "route-direct-offer.com",
+    "shop.92.5.154.45.sslip.io",
+    "spinbest-path.com",
+    "t.me/s/bitz_gift_official",
+    "youtube.com/shorts/lAFNa9eDzEA",
+    "youtube.com/watch?v=56ghJV2gZWA",
+    "youtube.com/watch?v=7Qkv740h_08",
+    "youtube.com/watch?v=8-ahyMpkb0E",
+    "youtube.com/watch?v=_KSuIPqjeJ8",
+    "youtube.com/watch?v=cCchzz4m5zs",
+    "youtube.com/watch?v=CEMjI06kDec",
+    "youtube.com/watch?v=czZDR7YFEh0",
+    "youtube.com/watch?v=ddG8xD_1Wi4",
+    "youtube.com/watch?v=EAhzhRmcQ-M",
+    "youtube.com/watch?v=gYRiN7JwQ1A",
+    "youtube.com/watch?v=IIgHtCV9R5k",
+    "youtube.com/watch?v=ljih4nmyI28",
+    "youtube.com/watch?v=NV1w3Z6ywLo",
+    "youtube.com/watch?v=QLi5Xhtxx7w",
+    "youtube.com/watch?v=QrfCtdl4KRQ",
+    "youtube.com/watch?v=ToZ4OnqfSfc",
+    "youtube.com/watch?v=VwC7XDqWGS0",
+    "youtube.com/watch?v=Y3C6Rc6Rr34",
+    "youtube.com/watch?v=zIGFQDg5F9E"
+  ],
+  "blacklist_meta": {
+    "009casino.co": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "100jilicasinoph.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "100jiligcashcasino.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "18pkcasino.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "1xcasino-55751.pro": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "22twogcashcasino.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "24casino-ie.org": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "3jlslot.vip": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "3volk-ae.win": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Карагандинской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "4jokerscasino.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "55bmwcasinoph.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "55jlcasinoph.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "57vgcashcasino.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "588jlgcashcasino.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "62jlgcashcasino.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "666casino.fun": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "678slots31.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "69casino.vip": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "6norm-xe.win": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Жамбылской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "74spinto218.casino": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "770-casinos.org": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "777betcasino.site": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "777betonlinecasinologin.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "777casinoapk.net": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "777casinoappapk.net": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "777casinobd.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "777casinocolombia.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "777slots.bond": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "77superslotsuskes.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "789betcasino.app": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "789luckslots.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "78slotsgo.net": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "7ballcasino.app": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "7bitcasino-wins.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "7cslotcasino.net": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "7k1219.casino": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "7k4222.casino": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "7k834u.casino": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "7khmgu.casino": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "7slots.today": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "866jlcasinoph.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "866jlgcashcasino.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "8728slotsb.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "8768slots.org": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "888bcasinogame.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "888casino3.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "888slot77.top": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "88ecasino.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "8k8casino.app": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "96phcasinoph.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "9777casino.org": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "999casinopuzzle.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "999slots-m.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "999slots.games": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "999slots.xyz": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "9bet.ru.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "9betcasino.vip": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "9slotgame.bio": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "aaajiligcashcasino.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "abcslot88.xyz": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "abuking-casino.net": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "active-elslotss.xyz": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "adacasino.org": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "admiralcasino1.xyz": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "arcasinobuenosaires.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "arkadacasino231.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Жамбылской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "auf08062.casino": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "az-betandreas-slot.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "bajicasino6.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "bankffin-kz.netlify.app": {
+      "category": "Фишинг / SOC",
+      "source": "Sentra SOC",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "beepbeep-casino.click": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "bestcryptocasinou0026onlinesp.lol": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "bestinarizona.casino": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "bestonlinecasinos24.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "casinorutoponlinetop11.xn--80afwrr.xn--p1ai": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Жамбылской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "e.kizdar-tokalki.net": {
+      "category": "Фишинг / SOC",
+      "source": "Sentra SOC",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "egov-kz-payout.vercel.app": {
+      "category": "Фишинг / SOC",
+      "source": "Sentra SOC",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "faro-casino311.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Жамбылской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "fenix-casino137.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Жамбылской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "gamacasino160.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Жамбылской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "giris.milanobeta.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "halyk-bank.netlify.app": {
+      "category": "Фишинг / SOC",
+      "source": "Sentra SOC",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "halykbank-kz.netlify.app": {
+      "category": "Фишинг / SOC",
+      "source": "Sentra SOC",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "hozsekrety.ru": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • Абай области",
+      "severity": "Оранжевая",
+      "date": "2026-12-02"
+    },
+    "ir1s-58la.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Карагандинской области",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "kaspi-bonus-payout-2026.vercel.app": {
+      "category": "Фишинг / SOC",
+      "source": "Sentra SOC",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "kz-photo-view.xyz": {
+      "category": "Фишинг / SOC",
+      "source": "Sentra SOC",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "olimpcasinokzzz.com": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • Абай области",
+      "severity": "Оранжевая",
+      "date": "2026-12-02"
+    },
+    "phishguard.92.5.154.45.sslip.io": {
+      "category": "Фишинг / SOC",
+      "source": "Sentra SOC",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "play.fin66.cc": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "route-direct-offer.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "shop.92.5.154.45.sslip.io": {
+      "category": "Фишинг / SOC",
+      "source": "Sentra SOC",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "spinbest-path.com": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Туркестанской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "t.me/s/bitz_gift_official": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • Абай области",
+      "severity": "Оранжевая",
+      "date": "2026-12-02"
+    },
+    "youtube.com/shorts/lafna9edzea": {
+      "category": "АФМ РК • Онлайн-казино",
+      "source": "ДЭР • Жамбылской области",
+      "severity": "Красная",
+      "date": "2026-12-01"
+    },
+    "youtube.com/watch?v=56ghjv2gzwa": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "youtube.com/watch?v=7qkv740h_08": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • Северо-Казахстанской области",
+      "severity": "Оранжевая",
+      "date": "2026-12-01"
+    },
+    "youtube.com/watch?v=8-ahympkb0e": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • Жамбылской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "youtube.com/watch?v=_ksuipqjej8": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "youtube.com/watch?v=ccchzz4m5zs": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "youtube.com/watch?v=cemji06kdec": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "youtube.com/watch?v=czzdr7yfeh0": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "youtube.com/watch?v=ddg8xd_1wi4": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "youtube.com/watch?v=eahzhrmcq-m": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "youtube.com/watch?v=gyrin7jwq1a": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "youtube.com/watch?v=iightcv9r5k": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • Жамбылской области",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "youtube.com/watch?v=ljih4nmyi28": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "youtube.com/watch?v=nv1w3z6ywlo": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "youtube.com/watch?v=qli5xhtxx7w": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "youtube.com/watch?v=qrfctdl4krq": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "youtube.com/watch?v=toz4onqfsfc": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-03"
+    },
+    "youtube.com/watch?v=vwc7xdqwgs0": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-02"
+    },
+    "youtube.com/watch?v=y3c6rc6rr34": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    },
+    "youtube.com/watch?v=zigfqdg5f9e": {
+      "category": "АФМ РК • Реклама казино",
+      "source": "ДЭР • городу Астана",
+      "severity": "Красная",
+      "date": "2026-12-04"
+    }
+  },
+  "whitelist_domains": [
+    "127.0.0.1",
+    "egov.kz",
+    "google.com",
+    "halykbank.kz",
+    "kaspi.kz",
+    "localhost"
+  ],
+  "suspicious_keywords": [],
+  "trusted_domains": [],
+  "suspicious_tlds": [],
+  "http_allowlist": [
+    "localhost",
+    "127.0.0.1"
+  ]
+}

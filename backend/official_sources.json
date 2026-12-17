@@ -1,0 +1,115 @@
+{
+  "banks": {
+    "halyk": {
+      "official_domains": [
+        "halykbank.kz",
+        "www.halykbank.kz",
+        "halykbank.com"
+      ],
+      "official_name": "Halyk Bank",
+      "country": "KZ"
+    },
+    "kaspi": {
+      "official_domains": [
+        "kaspi.kz",
+        "www.kaspi.kz"
+      ],
+      "official_name": "Kaspi Bank",
+      "country": "KZ"
+    },
+    "sberbank": {
+      "official_domains": [
+        "sberbank.ru",
+        "www.sberbank.ru",
+        "sberbank.kz"
+      ],
+      "official_name": "Sberbank",
+      "country": "RU/KZ"
+    },
+    "homecredit": {
+      "official_domains": [
+        "homecredit.kz",
+        "www.homecredit.kz"
+      ],
+      "official_name": "Home Credit Bank",
+      "country": "KZ"
+    },
+    "freedom": {
+      "official_domains": [
+        "bankffin.kz",
+        "www.bankffin.kz"
+      ],
+      "official_name": "Freedom Bank",
+      "country": "KZ"
+    }
+  },
+  "payment_systems": {
+    "stripe": {
+      "official_domains": [
+        "stripe.com",
+        "checkout.stripe.com"
+      ],
+      "official_name": "Stripe"
+    },
+    "paypal": {
+      "official_domains": [
+        "paypal.com",
+        "www.paypal.com"
+      ],
+      "official_name": "PayPal"
+    }
+  },
+  "tech_companies": {
+    "google": {
+      "official_domains": [
+        "google.com",
+        "accounts.google.com"
+      ],
+      "official_name": "Google"
+    },
+    "microsoft": {
+      "official_domains": [
+        "microsoft.com",
+        "account.microsoft.com"
+      ],
+      "official_name": "Microsoft"
+    }
+  },
+  "government": {
+    "referendum": {
+      "official_domains": [
+        "referendum.orda.gov.kz"
+      ],
+      "official_name": "Республиканский Референдум",
+      "country": "KZ"
+    },
+    "egov": {
+      "official_domains": [
+        "egov.kz",
+        "www.egov.kz"
+      ],
+      "official_name": "Электронное правительство РК (egov.kz)",
+      "country": "KZ"
+    },
+    "genproc": {
+      "official_domains": [
+        "prokuror.gov.kz",
+        "www.prokuror.gov.kz",
+        "academy-gp.kz",
+        "www.academy-gp.kz"
+      ],
+      "official_name": "Генеральная Прокуратура РК и Академия ПО",
+      "country": "KZ"
+    }
+  },
+  "industrial_companies": {
+    "alageum": {
+      "official_domains": [
+        "alageum.com",
+        "www.alageum.com"
+      ],
+      "official_name": "Alageum Electric",
+      "country": "KZ"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sentra AI</string>
+    <string name="gatekeeper_label">Проверить в Sentra AI</string>
+    <string name="accessibility_service_label">Sentra AI • Защита Chrome</string>
+    <string name="accessibility_service_description">Читает ТОЛЬКО адресную строку (URL) в браузере Chrome/Edge/Brave для мгновенной ИИ-проверки сайта на фишинг. Никогда не читает пароли, формы, карты или переписки.</string>
+</resources>
