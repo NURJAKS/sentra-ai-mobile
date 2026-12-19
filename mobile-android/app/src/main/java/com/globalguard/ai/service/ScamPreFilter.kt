@@ -76,7 +76,10 @@ object ScamPreFilter {
 
     fun looksLikeApkThreat(combinedLower: String): Boolean {
         if (!combinedLower.contains(".apk")) return false
-        return !combinedLower.contains("sentra-ai.apk") && !combinedLower.contains("globalguard")
+        return !combinedLower.contains("qalqan-ai.apk") &&
+            !combinedLower.contains("qalqan") &&
+            !combinedLower.contains("sentra-ai.apk") &&
+            !combinedLower.contains("globalguard")
     }
 
     fun isSuspiciousMessage(sender: String, body: String): Boolean {
@@ -84,8 +87,8 @@ object ScamPreFilter {
         if (cleanBody.length < 10) return false
         val low = "$sender $cleanBody".lowercase()
 
-        // Never scan Sentra AI's own notifications/overlays
-        if (low.contains("sentra ai") || low.contains("локальный ии") || low.contains("алаяқтық / scam")) {
+        // Never scan Qalqan AI's own notifications/overlays
+        if (low.contains("qalqan ai") || low.contains("sentra ai") || low.contains("локальный ии") || low.contains("алаяқтық / scam")) {
             return false
         }
 

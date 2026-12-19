@@ -11,8 +11,8 @@ android {
         applicationId = "com.globalguard.ai"
         minSdk = 26
         targetSdk = 35
-        versionCode = 2
-        versionName = "1.1.0"
+        versionCode = 3
+        versionName = "1.2.0"
 
         val apiBaseUrl = (project.findProperty("API_BASE_URL") as String?)
             ?: "https://api.globalguard.92.5.154.45.sslip.io/"

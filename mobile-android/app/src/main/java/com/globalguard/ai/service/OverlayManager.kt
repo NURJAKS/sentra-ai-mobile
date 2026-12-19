@@ -83,7 +83,7 @@ class OverlayManager(private val context: Context) {
             )
 
             val label = TextView(context).apply {
-                text = "SAFE • ${result.domain} • Sentra AI"
+                text = "SAFE • ${result.domain} • Qalqan AI"
                 setTextColor(Color.parseColor("#F8FAFC"))
                 textSize = 12.5f
                 setTypeface(Typeface.MONOSPACE, Typeface.BOLD)
@@ -193,7 +193,7 @@ class OverlayManager(private val context: Context) {
             content.addView(title)
 
             val subtitleBrand = TextView(context).apply {
-                text = "Sentra AI • Локальный ИИ"
+                text = "Qalqan AI • Локальный ИИ"
                 setTextColor(Color.parseColor("#94A3B8"))
                 textSize = 12.5f
                 gravity = Gravity.CENTER
@@ -222,7 +222,7 @@ class OverlayManager(private val context: Context) {
             }
 
             val aiHeader = TextView(context).apply {
-                text = "ВЕРДИКТ SENTRA AI"
+                text = "ВЕРДИКТ QALQAN AI"
                 setTextColor(Color.parseColor("#38BDF8"))
                 textSize = 11.5f
                 setTypeface(Typeface.MONOSPACE, Typeface.BOLD)
@@ -375,7 +375,7 @@ class OverlayManager(private val context: Context) {
                 }
             }
             val srcTag = TextView(context).apply {
-                text = "  $sourceLabel • Sentra AI"
+                text = "  $sourceLabel • Qalqan AI"
                 setTextColor(Color.parseColor("#94A3B8"))
                 textSize = 11f
                 setTypeface(Typeface.MONOSPACE, Typeface.NORMAL)

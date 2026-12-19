@@ -466,7 +466,7 @@ fun ScannerScreen(
                                 scope.launch {
                                     repository.reportThreat(res.sanitizedUrl, "url", res.shortSummary)
                                     reportedCurrent = true
-                                    Toast.makeText(context, "Жалоба отправлена в Sentra SOC", Toast.LENGTH_SHORT).show()
+                                    Toast.makeText(context, "Жалоба отправлена в Qalqan SOC", Toast.LENGTH_SHORT).show()
                                 }
                             }
                         }
@@ -525,7 +525,7 @@ fun ScannerScreen(
                     OutlinedTextField(
                         value = smsTextInput,
                         onValueChange = { smsTextInput = it },
-                        placeholder = { Text("Вставьте текст СМС или поделитесь им через «Поделиться → Sentra AI»...", color = TextMuted, fontSize = 12.5.sp) },
+                        placeholder = { Text("Вставьте текст СМС или поделитесь им через «Поделиться → Qalqan AI»...", color = TextMuted, fontSize = 12.5.sp) },
                         minLines = 3,
                         maxLines = 6,
                         modifier = Modifier.fillMaxWidth(),
@@ -647,7 +647,7 @@ fun ScannerScreen(
                                             scope.launch {
                                                 repository.reportThreat("SMS:${smsSenderInput}", "sms", res.explanation)
                                                 reportedSms = true
-                                                Toast.makeText(context, "Жалоба отправлена в Sentra SOC", Toast.LENGTH_SHORT).show()
+                                                Toast.makeText(context, "Жалоба отправлена в Qalqan SOC", Toast.LENGTH_SHORT).show()
                                             }
                                         }
                                     },
@@ -657,7 +657,7 @@ fun ScannerScreen(
                                 ) {
                                     Icon(Icons.Outlined.Flag, contentDescription = null, tint = accent, modifier = Modifier.size(15.dp))
                                     Spacer(modifier = Modifier.width(6.dp))
-                                    Text(if (reportedSms) "Отправлено в SOC" else "Пожаловаться в Sentra SOC", color = TextPrimary, fontSize = 12.sp)
+                                    Text(if (reportedSms) "Отправлено в SOC" else "Пожаловаться в Qalqan SOC", color = TextPrimary, fontSize = 12.sp)
                                 }
                             }
                         } else null

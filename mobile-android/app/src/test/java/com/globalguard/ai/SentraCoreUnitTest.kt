@@ -56,6 +56,12 @@ class SentraCoreUnitTest {
         )
         assertFalse(
             ScamPreFilter.isSuspiciousMessage(
+                "Qalqan AI",
+                "Локальный ИИ защищает ваше устройство"
+            )
+        )
+        assertFalse(
+            ScamPreFilter.isSuspiciousMessage(
                 "Sentra AI",
                 "Локальный ИИ защищает ваше устройство"
             )
@@ -68,6 +74,7 @@ class SentraCoreUnitTest {
     @Test
     fun scamPreFilter_detectsMaliciousApkButIgnoresSentraApk() {
         assertTrue(ScamPreFilter.looksLikeApkThreat("photo_kz.apk download"))
+        assertFalse(ScamPreFilter.looksLikeApkThreat("qalqan-ai.apk download"))
         assertFalse(ScamPreFilter.looksLikeApkThreat("sentra-ai.apk download"))
         assertFalse(ScamPreFilter.looksLikeApkThreat("normal document.pdf"))
     }

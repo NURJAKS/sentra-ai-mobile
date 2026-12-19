@@ -150,7 +150,7 @@ fun PulsingShieldEmblem(
         ) {
             Image(
                 painter = painterResource(id = R.drawable.ic_sentra_logo),
-                contentDescription = "Sentra AI",
+                contentDescription = "Qalqan AI",
                 contentScale = ContentScale.Crop,
                 modifier = Modifier
                     .size(size * 0.74f)

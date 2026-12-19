@@ -1,6 +1,6 @@
-# Sentra AI — Mobile Edition (Android + Backend + Family Shield)
+# Qalqan AI — Mobile Edition (Android + Backend + Family Shield)
 
-**Sentra AI (Mobile Edition)** is the standalone Android anti-phishing & anti-scam suite bundled with its required FastAPI backend, Family Shield Telegram bot, and self-hosted Danger Zones Leaflet map.
+**Qalqan AI (Mobile Edition)** is the standalone Android anti-phishing & anti-scam suite bundled with its required FastAPI backend, Family Shield Telegram bot, and self-hosted Danger Zones Leaflet map.
 
 > This repository packages **only the Mobile edition** (`mobile-android/`, `backend/`, and `map/`) so you can build the APK, install it on Android, or self-host its backend in minutes — without the Web landing page, Streamlit dashboard, or Chrome extension.
 
@@ -8,8 +8,9 @@
 
 ## Direct APK Download & Installation
 
-- **Direct HTTPS download (latest verified v1.1.0 release APK):**  
-  https://globalguard.92.5.154.45.sslip.io/download/sentra-ai.apk
+- **Direct HTTPS download (latest verified v1.2.0 Qalqan AI release APK):**  
+  https://globalguard.92.5.154.45.sslip.io/download/qalqan-ai.apk  
+  (legacy alias: https://globalguard.92.5.154.45.sslip.io/download/sentra-ai.apk)
 - **Built Release APK path (after `./gradlew assembleRelease`):**  
   `mobile-android/app/build/outputs/apk/release/app-release.apk`
 - **Install onto a connected Android device via ADB:**

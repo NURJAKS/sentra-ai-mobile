@@ -363,7 +363,7 @@ fun HistoryScreen(
                         ) {
                             Column(modifier = Modifier.weight(1f)) {
                                 Text(
-                                    text = if (isBlacklist) "База ЧС (АФМ РК / Sentra SOC)" else "Белый список организации",
+                                    text = if (isBlacklist) "База ЧС (АФМ РК / Qalqan SOC)" else "Белый список организации",
                                     color = TextPrimary,
                                     fontWeight = FontWeight.SemiBold,
                                     fontSize = 13.sp
@@ -519,7 +519,7 @@ fun HistoryScreen(
                                     )
                                     Text(
                                         text = if (isBlacklist) {
-                                            if (isUrlRule) "АФМ РК • URL-правило (YouTube / Telegram)" else "АФМ РК / Sentra SOC • Домен"
+                                            if (isUrlRule) "АФМ РК • URL-правило (YouTube / Telegram)" else "АФМ РК / Qalqan SOC • Домен"
                                         } else {
                                             "Доверенный домен"
                                         },

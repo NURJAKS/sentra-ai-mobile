@@ -109,7 +109,7 @@ class SentraNotificationListenerService : NotificationListenerService() {
                     onDismissed = { AlertDedupStore.markAlerted(this, text) }
                 )
                 showScamAlertNotification(
-                    title = "Sentra AI • Опасная установка .APK!",
+                    title = "Qalqan AI • Опасная установка .APK!",
                     body = "Обнаружена попытка скачать/установить неизвестный .APK файл ($title). Не устанавливайте приложения из мессенджеров!",
                     shareText = "$title: $text"
                 )
@@ -195,7 +195,7 @@ class SentraNotificationListenerService : NotificationListenerService() {
             val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
             val channel = NotificationChannel(
                 ALERT_CHANNEL_ID,
-                "Тревоги СМС и соц. инженерии Sentra AI",
+                "Тревоги СМС и соц. инженерии Qalqan AI",
                 NotificationManager.IMPORTANCE_HIGH
             ).apply {
                 description = "Мгновенные предупреждения о фейк-1414, мошеннических СМС и опасных .APK"

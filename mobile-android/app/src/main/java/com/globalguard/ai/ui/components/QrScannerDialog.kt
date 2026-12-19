@@ -203,7 +203,7 @@ fun QrScannerDialog(
                 )
                 Spacer(modifier = Modifier.height(6.dp))
                 Text(
-                    text = "Sentra AI проверит скрытую ссылку до открытия в браузере и защитит от QR-фишинга.",
+                    text = "Qalqan AI проверит скрытую ссылку до открытия в браузере и защитит от QR-фишинга.",
                     color = TextMuted,
                     fontSize = 12.sp,
                     textAlign = TextAlign.Center

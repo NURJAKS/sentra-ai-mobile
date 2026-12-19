@@ -156,7 +156,7 @@ private fun GlobalGuardMainShell(
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Image(
                                 painter = painterResource(id = R.drawable.ic_sentra_logo),
-                                contentDescription = "Sentra AI",
+                                contentDescription = "Qalqan AI",
                                 contentScale = ContentScale.Crop,
                                 modifier = Modifier
                                     .size(30.dp)
@@ -166,7 +166,7 @@ private fun GlobalGuardMainShell(
                             Spacer(modifier = Modifier.width(10.dp))
                             Text(
                                 text = when (selectedTab) {
-                                    0 -> "Sentra AI"
+                                    0 -> "Qalqan AI"
                                     1 -> "Сканер • QR • СМС"
                                     2 -> "Заң мен тәртіп • ҚАЗ"
                                     3 -> "Telegram Сканер"

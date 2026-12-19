@@ -271,7 +271,7 @@ fun ProtectionScreen(
                 ChromeUrlAccessibilityService.syncMasterShieldState(next)
                 Toast.makeText(
                     context,
-                    if (next) "Защита Sentra AI включена" else "Защита Sentra AI выключена",
+                    if (next) "Защита Qalqan AI включена" else "Защита Qalqan AI выключена",
                     Toast.LENGTH_SHORT
                 ).show()
             }
@@ -631,7 +631,7 @@ fun ProtectionScreen(
                             horizontalArrangement = Arrangement.SpaceBetween
                         ) {
                             Column(modifier = Modifier.weight(1f)) {
-                                Text("База угроз Sentra AI", color = TextPrimary, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                                Text("База угроз Qalqan AI", color = TextPrimary, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
                                 Text("Офлайн-правила: ${stats.blacklistedDomainsCount} доменов", color = TextMuted, fontSize = 11.sp)
                             }
                             IconButton(

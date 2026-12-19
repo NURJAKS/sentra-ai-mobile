@@ -194,7 +194,7 @@ private fun GatekeeperScreen(
                 PulsingShieldEmblem(active = false, size = 88.dp)
                 Spacer(modifier = Modifier.height(18.dp))
                 Text(
-                    text = "Sentra AI проверяет ссылку...",
+                    text = "Qalqan AI проверяет ссылку...",
                     color = TextPrimary,
                     fontSize = 19.sp,
                     fontWeight = FontWeight.Bold,
@@ -296,7 +296,7 @@ private fun GatekeeperScreen(
                         Icon(Icons.Outlined.Flag, contentDescription = null, tint = WarnAmber)
                         Spacer(modifier = Modifier.size(8.dp))
                         Text(
-                            text = if (reported) "Жалоба отправлена в SOC" else "Пожаловаться в Sentra SOC",
+                            text = if (reported) "Жалоба отправлена в SOC" else "Пожаловаться в Qalqan SOC",
                             color = TextPrimary,
                             fontSize = 13.5.sp
                         )

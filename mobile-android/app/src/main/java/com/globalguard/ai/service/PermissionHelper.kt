@@ -109,7 +109,7 @@ object PermissionHelper {
                 )
             ).apply {
                 putExtra("package_name", context.packageName)
-                putExtra("package_label", "Sentra AI")
+                putExtra("package_label", "Qalqan AI")
             },
             Intent(
                 Settings.ACTION_APPLICATION_DETAILS_SETTINGS,

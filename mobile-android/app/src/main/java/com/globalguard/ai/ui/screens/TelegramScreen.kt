@@ -992,7 +992,7 @@ private fun TelegramVerdictCardPro(
                     Icon(Icons.Outlined.Flag, contentDescription = null, tint = accent, modifier = Modifier.size(15.dp))
                     Spacer(modifier = Modifier.width(6.dp))
                     Text(
-                        text = if (reported) "Отправлено в Sentra SOC" else "Пожаловаться в Sentra SOC",
+                        text = if (reported) "Отправлено в Qalqan SOC" else "Пожаловаться в Qalqan SOC",
                         color = TextPrimary,
                         fontSize = 12.sp
                     )

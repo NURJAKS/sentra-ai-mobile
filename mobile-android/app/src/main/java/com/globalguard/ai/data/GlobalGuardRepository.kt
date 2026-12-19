@@ -52,8 +52,8 @@ class GlobalGuardRepository(private val context: Context) {
                 safe = false,
                 riskPercent = 98,
                 verdict = "опасно",
-                shortSummary = "Ресурс ${sanitized.host} находится в чёрном списке Sentra AI / АФМ РК (фишинг или запрещённое онлайн-казино).",
-                reasons = listOf("Обнаружен в локальной базе угроз Sentra AI / реестре АФМ РК"),
+                shortSummary = "Ресурс ${sanitized.host} находится в чёрном списке Qalqan AI / АФМ РК (фишинг или запрещённое онлайн-казино).",
+                reasons = listOf("Обнаружен в локальной базе угроз Qalqan AI / реестре АФМ РК"),
                 cached = true,
                 provider = "local_sqlite"
             )
@@ -122,7 +122,7 @@ class GlobalGuardRepository(private val context: Context) {
                     safe = true,
                     riskPercent = 5,
                     verdict = "безопасно",
-                    shortSummary = "Официальный / проверенный домен из локальной базы Sentra AI (офлайн-режим).",
+                    shortSummary = "Официальный / проверенный домен из локальной базы Qalqan AI (офлайн-режим).",
                     reasons = emptyList(),
                     cached = true,
                     provider = "local_sqlite"
@@ -211,7 +211,7 @@ class GlobalGuardRepository(private val context: Context) {
     ): Result<FamilyPairResponse> = withContext(Dispatchers.IO) {
         runCatching {
             val trimmed = rawQrOrCode.trim()
-            val code = if (trimmed.startsWith("sentra://", ignoreCase = true)) {
+            val code = if (trimmed.startsWith("sentra://", ignoreCase = true) || trimmed.startsWith("qalqan://", ignoreCase = true)) {
                 Uri.parse(trimmed).getQueryParameter("code")?.trim().orEmpty()
             } else {
                 trimmed

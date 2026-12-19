@@ -333,7 +333,7 @@ class ChromeUrlAccessibilityService : AccessibilityService() {
             val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
             val channel = NotificationChannel(
                 CHANNEL_ID,
-                "Защита Sentra AI",
+                "Защита Qalqan AI",
                 NotificationManager.IMPORTANCE_MIN
             ).apply {
                 description = "Постоянный фоновый щит от фишинга в браузере"
@@ -355,7 +355,7 @@ class ChromeUrlAccessibilityService : AccessibilityService() {
 
             val notification = NotificationCompat.Builder(this, CHANNEL_ID)
                 .setSmallIcon(R.drawable.ic_sentra_logo)
-                .setContentTitle("Sentra AI • Щит активен")
+                .setContentTitle("Qalqan AI • Щит активен")
                 .setContentText("Защита адресной строки браузера работает в фоне")
                 .setPriority(NotificationCompat.PRIORITY_MIN)
                 .setOngoing(true)
