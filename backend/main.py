@@ -969,7 +969,7 @@ async def check_url(
                 f"<b>Причина детектирования/блокировки:</b> {html_escape(str(analysis['reason']))}\n"
                 + (f"<b>Обнаружено паттернов/keywords:</b>\n" + '\n'.join(matched) if matched else "") +
                 f"\n<b>ИИ-Анализ сайта:</b>\n{ai_block}\n"
-                "---\nКонтакт: @cybersecurity_1bot | Sentra AI\n"
+                "---\nКонтакт: @cybersecurity_1bot | Qalqan AI\n"
             )
             background_tasks.add_task(send_tg_auto_report_extended, msg)
         else:
@@ -3516,7 +3516,7 @@ def telegram_report(
         f"<b>Длина HTML:</b> {html_size} байт\n"
         f"{js_block}\n"
         f"{ai_block}\n"
-        f"---\nКонтакт: @cybersecurity_1bot | Sentra AI\n"
+        f"---\nКонтакт: @cybersecurity_1bot | Qalqan AI\n"
     )
     if len(msg) > 4000:
         msg = msg[:3980] + "\n...(обрезано)"
@@ -3704,8 +3704,8 @@ def mobile_check_url(
     demo_ai = _get_demo_mock_analysis(sanitized_url, "payment")
     if is_blacklisted:
         bl_meta = (current_rules.get("blacklist_meta") or {}).get((matched_bl_entry or "").lower(), {})
-        bl_cat = bl_meta.get("category") or "Чёрный список Sentra AI"
-        bl_src = bl_meta.get("source") or "Sentra SOC"
+        bl_cat = bl_meta.get("category") or "Чёрный список Qalqan AI"
+        bl_src = bl_meta.get("source") or "Qalqan SOC"
         forms_detected = {}
         payment_res = {"score": 0.98}
         ai_res = {
@@ -3740,7 +3740,7 @@ def mobile_check_url(
         risk_percent = max(ai_risk, 95)
         action = "block"
         verdict = "опасно"
-        reasons.append(f"Домен {clean_host} находится в чёрном списке Sentra AI")
+        reasons.append(f"Домен {clean_host} находится в чёрном списке Qalqan AI")
     elif ai_verdict_is_dangerous(ai_verdict) or ai_risk >= 70 or (ai_res or {}).get("is_fake") is True:
         risk_percent = max(ai_risk, heuristic_risk, 75)
         action = "block"
@@ -3900,16 +3900,16 @@ def mobile_report_threat(req: MobileReportRequest):
     ts = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     kind = "Telegram-канал / чат" if (req.target_type or "").lower() == "telegram" else "Веб-сайт"
     msg = (
-        f"📱 <b>Жалоба из мобильного приложения Sentra AI</b>\n"
+        f"📱 <b>Жалоба из мобильного приложения Qalqan AI</b>\n"
         f"---\n"
         f"<b>Тип:</b> {html_escape(kind)}\n"
         f"<b>Объект:</b> <code>{html_escape(target[:300])}</code>\n"
         f"<b>Комментарий:</b> {html_escape((req.reason or 'Подозрение на мошенничество')[:500])}\n"
         f"<b>Время:</b> {ts}\n"
-        f"---\nКонтакт: @cybersecurity_1bot | Sentra AI"
+        f"---\nКонтакт: @cybersecurity_1bot | Qalqan AI"
     )
     send_tg_auto_report_extended(msg)
-    return {"success": True, "message": "Жалоба отправлена в центр реагирования Sentra AI"}
+    return {"success": True, "message": "Жалоба отправлена в центр реагирования Qalqan AI"}
 
 
 def _send_family_guardian_alert(
@@ -3967,7 +3967,7 @@ def _send_family_guardian_alert(
     ts = datetime.now().strftime("%H:%M:%S")
 
     text_msg = (
-        f"🛡 <b>СЕМЕЙНЫЙ ЩИТ SENTRA AI</b>\n"
+        f"🛡 <b>СЕМЕЙНЫЙ ЩИТ QALQAN AI</b>\n"
         f"{header}\n\n"
         f"👤 <b>Устройство близкого:</b> {member_name}\n"
         f"⚠️ <b>Уровень риска:</b> <b>{alert.risk_percent}%</b>\n"
@@ -3984,7 +3984,7 @@ def _send_family_guardian_alert(
                 {"text": "✅ Пропустить (в Белый)", "callback_data": f"fam_allow:{alert.id}"},
             ],
             [
-                {"text": "📡 Подать жалобу в Sentra SOC", "callback_data": f"fam_soc:{alert.id}"},
+                {"text": "📡 Подать жалобу в Qalqan SOC", "callback_data": f"fam_soc:{alert.id}"},
             ],
         ]
     }
@@ -4162,7 +4162,7 @@ def mobile_check_sms(
 
     if is_kazakh_msg:
         ctx_prompt = (
-            "Сен — Sentra AI киберқауіпсіздік және әлеуметтік инженерия сарапшысысың.\n"
+            "Сен — Qalqan AI киберқауіпсіздік және әлеуметтік инженерия сарапшысысың.\n"
             "Сырттай өте сыпайы, мейірімді немесе достық болып көрінетін ЖАСЫРЫН фишинг пен алаяқтықты анықта:\n"
             "1) «Қызыма / жиеніме байқауда дауыс берші ❤️» -> WhatsApp/Telegram аккаунтын ұрлау;\n"
             "2) «Гүл / курьер жеткізу — SMS-тегі 4 санды айтыңыз» -> eGov 1414 немесе банк кодын ұрлау;\n"
@@ -4183,7 +4183,7 @@ def mobile_check_sms(
         )
     else:
         ctx_prompt = (
-            "Ты эксперт Sentra AI по психологии социальной инженерии и скрытому фишингу в Казахстане/СНГ.\n"
+            "Ты эксперт Qalqan AI по психологии социальной инженерии и скрытому фишингу в Казахстане/СНГ.\n"
             "Умей распознавать ФИШИНГ, ЗАМАСКИРОВАННЫЙ ПОД ДОБРЫЙ, ВЕЖЛИВЫЙ ИЛИ УМИЛЯЮЩИЙ ТЕКСТ:\n"
             "1) «Проголосуй пожалуйста за племянницу / дочку в конкурсе ❤️» + ссылка/код -> угон WhatsApp/Telegram;\n"
             "2) «Вам доставка букета цветов 💐 / курьер — назовите 4 цифры из СМС» -> кража кода 1414/eGov/банка;\n"
@@ -4353,7 +4353,7 @@ def family_pair_device(
     bot_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     if bot_token and link.guardian_chat_id:
         confirm_msg = (
-            f"✅ <b>Семейный щит Sentra AI активирован!</b>\n\n"
+            f"✅ <b>Семейный щит Qalqan AI активирован!</b>\n\n"
             f"📱 Устройство <b>«{html_escape(link.protected_name)}»</b> успешно привязано к вашему Telegram.\n"
             f"Теперь при любом высоком риске (фишинг ≥ 80%, фейк-СМС 1414 или попытка установить .APK) "
             f"вы мгновенно получите тревогу сюда с кнопками управления."
@@ -5129,7 +5129,7 @@ _KYZYLORDA_SEED_HAZARDS = [
         "lat": 44.8479,
         "lng": 65.4932,
         "radius_m": 260,
-        "description": "Тұрақ пен дүкен кассаларында жалған Kaspi QR жапсырмалары анықталды. Төлем жасамас бұрын Sentra AI QR-сканерімен тексеріңіз.",
+        "description": "Тұрақ пен дүкен кассаларында жалған Kaspi QR жапсырмалары анықталды. Төлем жасамас бұрын Qalqan AI QR-сканерімен тексеріңіз.",
         "reports_count": 14,
         "source": "sentra_ai",
     },
@@ -5220,7 +5220,7 @@ _KYZYLORDA_SEED_HAZARDS = [
         "lat": 44.8486,
         "lng": 65.4819,
         "radius_m": 200,
-        "description": "Іс-шара қонақтарына арналған жалған «Жүлде ұтысы» QR-коды фишингтік формаға апарады (Sentra AI бұғаттады).",
+        "description": "Іс-шара қонақтарына арналған жалған «Жүлде ұтысы» QR-коды фишингтік формаға апарады (Qalqan AI бұғаттады).",
         "reports_count": 8,
         "source": "sentra_ai",
     },
@@ -5377,7 +5377,7 @@ _KZ_FRAUD_PLAYBOOKS = {
             "AnyDesk / RustDesk / TeamViewer бағдарламасын ОРНАТПАҢЫЗ, егер орнатсаңыз — дереу өшіріңіз.",
             "Қоңырауды үзіп, телефондағы мобильді интернет пен Wi-Fi-ды 1 минутқа өшіріп қосыңыз.",
             "Банк қосымшаларының паролін ауыстырып, жақын туыстарыңызға хабар беріңіз.",
-            "Қажет болса, Sentra AI «Отбасылық қалқан» арқылы балаларыңызға SOS жіберіңіз.",
+            "Қажет болса, Qalqan AI «Отбасылық қалқан» арқылы балаларыңызға SOS жіберіңіз.",
         ],
         "red_flags_kk": [
             "«Қорғаныс қосымшасын орнатыңыз» деп AnyDesk / RustDesk / .apk сілтемесін жіберу",
@@ -5399,7 +5399,7 @@ _KZ_FRAUD_PLAYBOOKS = {
         "steps_kk": [
             "Күмән туса, банк картасының артқы бетіндегі ресми нөмірге өзіңіз қоңырау шалыңыз.",
             "Ешкімге SMS-код, PIN-код және картаның артқы 3 санын (CVV) айтпаңыз.",
-            "Күдікті сілтеме немесе QR-код кездессе, алдымен Sentra AI сканерімен тексеріңіз.",
+            "Күдікті сілтеме немесе QR-код кездессе, алдымен Qalqan AI сканерімен тексеріңіз.",
         ],
         "red_flags_kk": [],
         "emergency_numbers": ["102 — Полиция", "1414 — Ресми eGov байланыс орталығы"],
@@ -5457,7 +5457,7 @@ def kz_phone_fraud_assistant(
 
     prompt = (
         "Сен — Қазақстан азаматтарын телефон алаяқтығынан (вишинг, жалған 1414, жалған банк қызметкері, "
-        "жалған полиция/туыс, AnyDesk/RustDesk, WhatsApp .apk) қорғайтын Sentra AI қазақша көмекшісісің.\n"
+        "жалған полиция/туыс, AnyDesk/RustDesk, WhatsApp .apk) қорғайтын Qalqan AI қазақша көмекшісісің.\n"
         "БАРЛЫҚ мәтінді ТЕК ТАЗА, САУАТТЫ ЖӘНЕ ҚАРАПАЙЫМ ҚАЗАҚ ТІЛІНДЕ жаз (қарт адамдарға да түсінікті болсын).\n\n"
         f"Қоңырау шалған нөмір: {caller or 'көрсетілмеген'}\n"
         f"Азаматтың сұрағы / қоңырау сипаттамасы:\n{question}\n\n"

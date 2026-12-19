@@ -146,7 +146,7 @@ def _format_tg_result(res: Dict[str, Any]) -> str:
     if tip:
         lines.append(f"\n💡 <i>{html_escape(str(tip))}</i>")
 
-    lines.append("\n🛡 <i>Sentra AI • Privacy-by-Design</i>")
+    lines.append("\n🛡 <i>Qalqan AI • Privacy-by-Design</i>")
     return "\n".join(lines)[:4000]
 
 
@@ -210,7 +210,7 @@ def _analyze_web_url_sync(raw_url: str) -> str:
         for r in risks[:4]:
             lines.append(f"• {html_escape(str(r))}")
 
-    lines.append("\n🛡 <i>Sentra AI</i>")
+    lines.append("\n🛡 <i>Qalqan AI</i>")
     return "\n".join(lines)[:4000]
 
 
@@ -223,7 +223,7 @@ async def cmd_start(message: Message) -> None:
     if _is_soc_group(message) or message.chat.type != ChatType.PRIVATE:
         return
     text = (
-        "🛡 <b>Sentra AI — Антифишинг, СМС-защита и Семейный щит</b>\n\n"
+        "🛡 <b>Qalqan AI — Антифишинг, СМС-защита и Семейный щит</b>\n\n"
         "Что я умею:\n\n"
         "👨‍👩‍👧 <b>/family — Семейный щит (Guardian Mode)</b>\n"
         "Создайте QR-код для привязки телефона родителей. Если у мамы или бабушки сработает угроза (риск ≥ 80%, фейк-СМС 1414 или .APK), вы мгновенно получите тревогу сюда с кнопками управления!\n\n"
@@ -247,7 +247,7 @@ async def cmd_kz_komek(message: Message) -> None:
     query = parts[1].strip() if len(parts) > 1 else ""
     if not query:
         await message.answer(
-            "🇰🇿 <b>Sentra AI — Телефон алаяқтығынан қорғайтын қазақша көмекші</b>\n\n"
+            "🇰🇿 <b>Qalqan AI — Телефон алаяқтығынан қорғайтын қазақша көмекші</b>\n\n"
             "Маған күдікті қоңырау немесе хабарлама туралы жазыңыз:\n"
             "• <code>/komek Маған 1414-тен хабарласып SMS код сұрады</code>\n"
             "• <code>/komek Банк қызметкері AnyDesk орнат деді</code>\n"
@@ -323,13 +323,13 @@ async def cmd_family(message: Message) -> None:
         f"👤 Профиль: <b>{html_escape(custom_member)}</b>\n"
         f"🔑 Код привязки: <code>{code}</code>\n\n"
         "<b>Как подключить телефон близкого за 5 секунд:</b>\n"
-        "1. Откройте <b>Sentra AI</b> на телефоне близкого.\n"
+        "1. Откройте <b>Qalqan AI</b> на телефоне близкого.\n"
         "2. Нажмите <b>«Семейный щит» → «Привязать по QR-коду»</b>.\n"
         "3. Наведите камеру на этот QR-код (или введите код <code>" + code + "</code> вручную).\n\n"
         "⚡ Как только на устройстве сработает угроза (опасный сайт, фейк 1414 или .APK), тревога мгновенно придёт сюда с кнопками: <b>В ЧС / Пропустить / Жалоба в SOC</b>."
     )
     await message.answer_photo(
-        photo=BufferedInputFile(png_bytes, filename=f"sentra_family_{code}.png"),
+        photo=BufferedInputFile(png_bytes, filename=f"qalqan_family_{code}.png"),
         caption=caption,
         parse_mode=ParseMode.HTML,
     )
@@ -390,7 +390,7 @@ async def handle_family_decision(callback: CallbackQuery, bot: Bot) -> None:
             if safe_domain and safe_domain not in shared_hosts:
                 _update_rules_domain(safe_domain, "blacklist_domains")
             decision_text = (
-                f"📡 <b>ЖАЛОБА #{incident.id} ОТПРАВЛЕНА В SENTRA SOC</b>\n"
+                f"📡 <b>ЖАЛОБА #{incident.id} ОТПРАВЛЕНА В QALQAN SOC</b>\n"
                 f"Ресурс <code>{html_escape(target_label)}</code> заблокирован в глобальном ЧС и зарегистрирован в консоли SOC (Web Workbench / Dashboard)."
             )
             soc_report_msg = (
@@ -543,7 +543,7 @@ async def main() -> None:
     bot = Bot(token=token)
     dp = Dispatcher()
     dp.include_router(router)
-    logger.info("Starting Sentra AI Telegram bot polling (@cybersecurity_1bot)...")
+    logger.info("Starting Qalqan AI Telegram bot polling (@cybersecurity_1bot)...")
     await bot.delete_webhook(drop_pending_updates=False)
     await dp.start_polling(bot, allowed_updates=["message", "callback_query"])
 
