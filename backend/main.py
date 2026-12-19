@@ -3787,6 +3787,35 @@ def mobile_check_url(
             f"Неофициальный домен ({clean_host}) запрашивает карту/CVV вместе с ИИН, паролем или SMS-кодом",
         )
 
+    # Strict guardrail against LLM context-cloaking on free hosting platforms:
+    # Any free-hosting subdomain containing a card/password/OTP/identity input form is elevated to at least WARN (68-74%+).
+    _FREE_HOSTING_SUFFIXES = (
+        ".onrender.com", ".netlify.app", ".vercel.app", ".pages.dev",
+        ".github.io", ".firebaseapp.com", ".web.app", ".herokuapp.com",
+        ".railway.app", ".surge.sh", ".glitch.me", ".replit.app",
+        ".repl.co", ".ngrok-free.app", ".ngrok.io", ".trycloudflare.com",
+        ".workers.dev", ".fly.dev", ".pythonanywhere.com", ".000webhostapp.com",
+    )
+    free_host_sensitive_form = (
+        not is_official
+        and not is_whitelisted
+        and any(clean_host.endswith(sfx) for sfx in _FREE_HOSTING_SUFFIXES)
+        and (
+            forms_detected.get("has_card_field")
+            or forms_detected.get("has_otp_sms_field")
+            or forms_detected.get("has_identity_field")
+            or forms_detected.get("has_password_field")
+        )
+    )
+    if free_host_sensitive_form and action == "allow":
+        risk_percent = max(risk_percent, 74 if forms_detected.get("has_card_field") else 68)
+        action = "warn"
+        verdict = "подозрительно"
+        reasons.insert(
+            0,
+            f"Бесплатный хостинг ({clean_host}) содержит форму ввода конфиденциальных данных (карта, пароль, SMS-код или ИИН)",
+        )
+
     # Merge human-readable reasons
     for r in ((ai_res or {}).get("risks") or []):
         if r and str(r) not in reasons:
@@ -3817,6 +3846,11 @@ def mobile_check_url(
                 else f"Обнаружены признаки фишинга или обмана на сайте {clean_host}."
             )
         ).strip()
+        if free_host_sensitive_form and action == "warn":
+            short_summary = (
+                f"ВНИМАНИЕ: сайт на бесплатном хостинге ({clean_host}) содержит форму ввода "
+                f"банковской карты или личных данных — не вводите реальные реквизиты. {short_summary}"
+            )
 
     # 3. Log incident in SQLite
     incident = Incident(
